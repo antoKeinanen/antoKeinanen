@@ -3,6 +3,7 @@ I am
 - Developer @ [Singularity Designs](https://www.singularitydesigns.fi/)
 - CS student @ [University of Helsinki](https://helsinki.fi)
 - Active member & Systems administrator team @ [TKO-äly](https://tko-aly.fi)
+- IT-officer @ [Hämäläis-Osakunta](https://hamalais-osakunta.fi)
 - Member @ [Testausserveri](https://testausserveri.fi)
 
 Projects I have worked on
