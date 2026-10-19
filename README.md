@@ -18,6 +18,7 @@ Contact me
 ---
 - Email: [AntoKeinanen@iki.fi](mailto:antokeinanen@iki.fi)
 - Discord: `@anto.k` or ID:`360475200560824330`
+- Telegram: [@klusteri](https://t.me/klusteri)
 - Public key: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDFOUhXrZt1gmR2zsWidOPkwHZd/39ij5hz9VzX8ENHL`
 
 ![](https://komarev.com/ghpvc/?username=antokeinanen)
