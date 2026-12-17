@@ -4,7 +4,7 @@ I am
 - CS student @ [University of Helsinki](https://helsinki.fi)
 - Senior systems administrator & Board '27 @ [TKO-äly](https://tko-aly.fi)
 - IT-officer @ [Hämäläis-Osakunta](https://hamalais-osakunta.fi)
-- Web Wizard Board '27 @ [Limes](https://limes.fi)
+- Web Wizard & Board '27 @ [Limes](https://limes.fi)
 - Member @ [Testausserveri](https://testausserveri.fi)
 
 Projects I have worked on
